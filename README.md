@@ -8,9 +8,7 @@ El dataset utilizado es **«Terremotos relevantes, 1965-2016»**, publicado por 
 
 Se eligió este dataset porque trata un fenómeno natural que afecta a millones de personas, tiene suficientes datos para un análisis exploratorio completo (EDA) y combina variables numéricas, categóricas y geográficas. El dashboard parte del análisis de la **Tarea 3** y lo convierte en una herramienta que cualquier persona puede explorar.
 
-[![Abrir en Streamlit][https://TU-APP.streamlit.app](https://datasetterremotosappio-jeaec2pryuk9ia9pstmec2.streamlit.app/)
-
-**🔗 Dashboard en línea:** [https://TU-APP.streamlit.app](https://datasetterremotosappio-jeaec2pryuk9ia9pstmec2.streamlit.app/)
+**🔗 Dashboard en línea:** https://datasetterremotosappio-jeaec2pryuk9ia9pstmec2.streamlit.app/
 
 ![Captura del dashboard](Imagen_1dashboard.png)
 ![Captura del dashboard](Imagen_2dashboard.jpeg)
