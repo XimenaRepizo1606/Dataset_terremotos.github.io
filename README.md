@@ -5,10 +5,10 @@
 **🔗 Dashboard en línea:** [https://TU-APP.streamlit.app](https://datasetterremotosappio-jeaec2pryuk9ia9pstmec2.streamlit.app/)
 
 ![Captura del dashboard](Imagen_1dashboard.png)
-![Captura del dashboard](Imagen_2dashboard.png)
-![Captura del dashboard](Imagen_3dashboard.png)
-![Captura del dashboard](Imagen_4dashboard.png)
-![Captura del dashboard](Imagen_5dashboard.png)
+![Captura del dashboard](Imagen_2dashboard.jpeg)
+![Captura del dashboard](Imagen_3dashboard.jpeg)
+![Captura del dashboard](Imagen_4dashboard.jpeg)
+![Captura del dashboard](Imagen_5dashboard.jpeg)
 
 ## 📖 Descripción del proyecto
 
