@@ -4,9 +4,9 @@
 
 Este proyecto es un dashboard interactivo hecho con **Streamlit** que responde una pregunta central: **¿dónde se concentran los terremotos más fuertes del mundo?** Permite explorar los sismos registrados entre 1965 y 2016, filtrarlos por tipo de evento, estado del registro, magnitud y año, y ver cómo cambian las métricas y las gráficas al instante.
 
-El dataset utilizado es **«Terremotos relevantes, 1965-2016»**, publicado por el Centro Nacional de Información Sísmica de EE. UU. (NEIC). Contiene 23.412 registros de todos los sismos de magnitud 5,5 o más, con fecha, hora, ubicación, profundidad y magnitud.
+El dataset utilizado es **Terremotos relevantes, 1965-2016**, publicado por el Centro Nacional de Información Sísmica de EE. UU. (NEIC). Contiene 23.412 registros de todos los sismos de magnitud 5,5 o más, con fecha, hora, ubicación, profundidad y magnitud.
 
-Se eligió este dataset porque trata un fenómeno natural que afecta a millones de personas, tiene suficientes datos para un análisis exploratorio completo (EDA) y combina variables numéricas, categóricas y geográficas. El dashboard parte del análisis de la **Tarea 3** y lo convierte en una herramienta que cualquier persona puede explorar.
+Se eligió este dataset porque trata un fenómeno natural que afecta a millones de personas, tiene suficientes datos para un análisis exploratorio completo (EDA) y combina variables numéricas, categóricas y geográficas. El dashboard parte del análisis de la Tarea 3 y lo convierte en una herramienta que cualquier persona puede explorar.
 
 **🔗 Dashboard en línea:** https://datasetterremotosappio-jeaec2pryuk9ia9pstmec2.streamlit.app/
 
