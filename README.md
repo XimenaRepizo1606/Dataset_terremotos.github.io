@@ -2,9 +2,13 @@
 
 [![Abrir en Streamlit](https://static.streamlit.io/badges/streamlit_badge_black_white.svg)](https://TU-APP.streamlit.app)
 
-**🔗 Dashboard en línea:** https://TU-APP.streamlit.app
+**🔗 Dashboard en línea:** [https://TU-APP.streamlit.app](https://datasetterremotosappio-jeaec2pryuk9ia9pstmec2.streamlit.app/)
 
 ![Captura del dashboard](Imagen_1dashboard.png)
+![Captura del dashboard](Imagen_2dashboard.png)
+![Captura del dashboard](Imagen_3dashboard.png)
+![Captura del dashboard](Imagen_4dashboard.png)
+![Captura del dashboard](Imagen_5dashboard.png)
 
 ## 📖 Descripción del proyecto
 
@@ -70,12 +74,16 @@ Asegúrate de que `database.csv` esté en la misma carpeta que `app.py`.
 ## 📁 Estructura del repositorio
 
 ```text
-├── app.py                          # Código del dashboard
-├── database.csv                    # Dataset NEIC 1965-2016
-├── requirements.txt                # Dependencias
-├── Tarea_3_Ximena_Repizo.ipynb     # Análisis exploratorio (EDA)
-├── Imagen_1dashboard.png           # Captura del dashboard
-└── README.md
+├── app.py                         # Código del dashboard
+├── database.csv                   # Dataset NEIC 1965-2016
+├── requirements.txt               # Dependencias
+├── Tarea_3_Ximena_Repizo.ipynb    # Análisis exploratorio (EDA)
+├── Imagen_1dashboard.png          # Captura del dashboard
+├── Imagen_2dashboard.png          # Captura del dashboard
+├── Imagen_3dashboard.png          # Captura del dashboard
+├── Imagen_4dashboard.png          # Captura del dashboard
+├── Imagen_5dashboard.png          # Captura del dashboard
+└── README.md                      # Documentación del proyecto
 ```
 
 ## 🎓 Autoría
